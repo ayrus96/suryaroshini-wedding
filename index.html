@@ -4,62 +4,80 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Suryaprakash &amp; Roshini – Wedding Invitation</title>
-<meta name="claude:search" content="A cinematic one-screen Tamil wedding invitation for Suryaprakash S and Roshini K. The sky moves from dawn to a starry night behind a temple gopuram silhouette and coconut palms as you move through slides: welcome, cartoon couple, the quote latitude and longitude meet covalent bond, two hometowns, countdown, reception and marriage, venue Sri Krishna Thirumana Mahal, Thiruthuraipoondi.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;600&family=Noto+Serif+Tamil:wght@500&display=swap">
+<meta name="claude:search" content="A one-screen Tamil wedding invitation for Suryaprakash S and Roshini K set in a living Cauvery delta landscape: contour hills, paddy fields, a winding river, an orbiting satellite and glowing molecules like fireflies. The sky travels from dawn to deep night and back to sunrise. Includes periodic-table tiles S and K, the quote latitude and longitude meet covalent bond, countdown, reception, marriage and venue Sri Krishna Thirumana Mahal, Thiruthuraipoondi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Outfit:wght@400;600&family=Noto+Serif+Tamil:wght@500&display=swap">
 <style>
-@property --a{syntax:"<color>";inherits:true;initial-value:#2b2150}
-@property --b{syntax:"<color>";inherits:true;initial-value:#f2a65a}
-@property --sil{syntax:"<color>";inherits:true;initial-value:#120d26}
-:root{--ink:#FFF8EA;--muted:#E3DCEE;--gold:#F6C066;--rose:#FF9C8A;--glass:rgba(10,12,34,.55);--line:rgba(255,248,234,.28)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(4,6,22,.62)}}
-:root[data-theme="dark"]{--glass:rgba(4,6,22,.62)}
+@property --a{syntax:"<color>";inherits:true;initial-value:#2f2a5e}
+@property --b{syntax:"<color>";inherits:true;initial-value:#f4a860}
+@property --hill{syntax:"<color>";inherits:true;initial-value:#6b5a86}
+@property --l1{syntax:"<color>";inherits:true;initial-value:#3b6b3f}
+@property --l2{syntax:"<color>";inherits:true;initial-value:#5a8a46}
+@property --l3{syntax:"<color>";inherits:true;initial-value:#7fa653}
+@property --wr{syntax:"<color>";inherits:true;initial-value:#e9a27a}
+:root{--ink:#FFFBF0;--muted:#E4E9EE;--gold:#F2C14E;--aqua:#86E6D4;--glass:rgba(8,14,30,.55);--line:rgba(255,251,240,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--glass:rgba(3,8,20,.64)}}
+:root[data-theme="dark"]{--glass:rgba(3,8,20,.64)}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;overflow:hidden}
-body{color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;background:linear-gradient(var(--a),var(--b));transition:--a 2.2s,--b 2.2s,--sil 2.2s}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;margin:0;line-height:1.02}
+body{color:var(--ink);font:400 17px/1.6 Outfit,system-ui,sans-serif;background:linear-gradient(var(--a),var(--b));transition:--a 2.2s,--b 2.2s,--hill 2.2s,--l1 2.2s,--l2 2.2s,--l3 2.2s,--wr 2.2s}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;margin:0;line-height:1.04}
 .ta{font-family:"Noto Serif Tamil",serif}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-#stars{position:fixed;inset:0;opacity:var(--st,0);transition:opacity 2.2s}
+#stars{position:fixed;inset:0 0 45% 0;opacity:var(--st,0);transition:opacity 2.2s}
 #stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw 3s ease-in-out infinite alternate}
-@keyframes tw{from{opacity:.25}to{opacity:1}}
-#sun{position:fixed;left:34%;top:var(--sy,70%);width:clamp(70px,12vw,150px);aspect-ratio:1;border-radius:50%;background:var(--sc,#F6C066);box-shadow:0 0 90px 40px var(--sg,rgba(246,192,102,.5));transition:top 2.2s cubic-bezier(.6,0,.3,1),background 2.2s,box-shadow 2.2s}
-svg.scene{position:fixed;left:0;right:0;bottom:0;width:100%;height:62vh}
-.sil{fill:var(--sil)}.win{fill:#FFD27A;opacity:var(--gl,.2);transition:opacity 2.2s}
-#bokeh{position:fixed;inset:auto 0 0 0;height:50vh;pointer-events:none;overflow:hidden}
-#bokeh i{position:absolute;bottom:-30px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,122,.55),transparent 70%);animation:up linear infinite}
-@keyframes up{to{transform:translateY(-55vh);opacity:0}}
-.garland{position:fixed;top:0;left:0;right:0;height:30px;z-index:4;pointer-events:none;background:radial-gradient(circle at 10px 0,#fff 7px,transparent 8px) 0 0/20px 22px repeat-x,radial-gradient(circle at 20px 0,var(--gold) 9px,transparent 10px) 0 0/40px 30px repeat-x,radial-gradient(circle at 0 0,var(--rose) 8px,transparent 9px) 0 0/40px 30px repeat-x;opacity:.92}
+@keyframes tw{from{opacity:.2}to{opacity:1}}
+#sun{position:fixed;left:30%;top:var(--sy,70%);width:clamp(70px,11vw,140px);aspect-ratio:1;border-radius:50%;background:var(--sc);box-shadow:0 0 90px 40px var(--sg);transition:top 2.2s cubic-bezier(.6,0,.3,1),background 2.2s,box-shadow 2.2s}
+#sat{position:fixed;top:17%;left:0;width:42px;animation:orb 42s linear infinite;opacity:.9}
+@keyframes orb{0%{transform:translate(-12vw,24px) rotate(-12deg)}50%{transform:translate(52vw,-8px) rotate(0)}100%{transform:translate(112vw,24px) rotate(12deg)}}
+#sat .p{animation:ping 2.4s ease-out infinite;transform-origin:21px 24px}
+@keyframes ping{from{opacity:.9;transform:scale(.3)}to{opacity:0;transform:scale(2.2)}}
+.bird{position:fixed;width:26px;fill:none;stroke:#1c2640;stroke-width:2;stroke-linecap:round;opacity:var(--bd,0);transition:opacity 2.2s;animation:fly linear infinite}
+@keyframes fly{from{transform:translateX(-10vw)}to{transform:translateX(112vw) translateY(-30px)}}
+svg.scene{position:fixed;left:0;right:0;bottom:0;width:100%;height:60vh}
+.tr{fill:color-mix(in srgb,var(--l1) 55%,#000)}
+.sh{fill:#fff;opacity:.25;animation:tw 4s ease-in-out infinite alternate}
+#mol{position:fixed;inset:35% 0 0 0;pointer-events:none;overflow:hidden;opacity:var(--fi,.3);transition:opacity 2.2s}
+#mol svg{position:absolute;bottom:-70px;fill:none;stroke:var(--aqua);stroke-width:1.6;stroke-linecap:round;filter:drop-shadow(0 0 5px var(--aqua));animation:rise linear infinite}
+#mol circle{fill:var(--aqua);stroke:none}
+@keyframes rise{10%{opacity:1}to{transform:translateY(-62vh) rotate(60deg);opacity:0}}
+.thor{position:fixed;top:0;left:0;right:0;height:34px;z-index:4;pointer-events:none;background:radial-gradient(ellipse 8px 17px at 50% 0,#4aa14e 96%,transparent) 0 0/24px 34px repeat-x,radial-gradient(circle at 12px 8px,var(--gold) 6px,transparent 7px) 0 0/48px 34px repeat-x}
 .deck{position:fixed;inset:0}
-.slide{position:absolute;inset:0;padding:clamp(4.5rem,15vh,9rem) 7vw 0;opacity:0;pointer-events:none;transform:scale(.97);transition:opacity .6s,transform .8s;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.slide{position:absolute;inset:0;padding:clamp(4.5rem,15vh,9rem) 7vw 0;opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .6s,transform .8s;text-shadow:0 2px 16px rgba(0,0,0,.5)}
 .slide.on{opacity:1;pointer-events:auto;transform:none;transition-delay:.9s}
-.slide>*{max-width:min(620px,100%)}
+.slide>*{max-width:min(640px,100%)}
 .k{color:var(--gold);margin:0 0 .8rem}
-h1{font-size:clamp(2.8rem,9.5vw,7rem);letter-spacing:-.02em}
+h1{font-size:clamp(2.7rem,9.2vw,6.8rem);letter-spacing:-.02em}
 h1 i{display:block;color:var(--gold);font-size:.45em;margin:.15em 0}
-h2{font-size:clamp(2.2rem,6.2vw,4.2rem)}
+h2{font-size:clamp(2.1rem,6vw,4rem)}
 p.l{color:var(--muted);margin:1rem 0 0;max-width:44ch}
+p.l.big{font-size:1.3rem;max-width:34ch;color:var(--ink)}
 .glass{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);text-shadow:none}
-.couple{display:flex;align-items:flex-end;gap:clamp(.6rem,3vw,1.6rem);margin-top:1.4rem}
+.couple{display:flex;align-items:flex-end;gap:clamp(.6rem,3vw,1.6rem);margin-top:1.3rem}
 .who{text-align:center}
-.who .arch{width:clamp(110px,22vw,200px);aspect-ratio:4/5;border-radius:999px 999px 12px 12px;overflow:hidden;border:2px solid var(--gold);background:linear-gradient(#FFE2B0,#F2A65A)}
-.who.b .arch{background:linear-gradient(#FFD0D6,#D8566A)}
+.who .arch{width:clamp(105px,21vw,190px);aspect-ratio:4/5;border-radius:999px 999px 12px 12px;overflow:hidden;border:2px solid var(--gold);background:linear-gradient(#FFF0C0,#F2C14E)}
+.who.b .arch{background:linear-gradient(#CFF5EC,#4CB8A4)}
 .who svg{width:100%;height:100%;display:block}
-.who h3{font-size:1.35rem;margin-top:.7rem}
-.heart{width:clamp(26px,5vw,44px);fill:var(--rose);margin-bottom:3rem;animation:beat 1.6s ease-in-out infinite}
+.who h3{font-size:1.3rem;margin-top:.7rem}
+.heart{width:clamp(26px,5vw,44px);fill:#FF9C8A;margin-bottom:3rem;animation:beat 1.6s ease-in-out infinite}
 @keyframes beat{50%{transform:scale(1.2)}}
-.quote{font:italic 500 clamp(2.4rem,7.5vw,5rem)/1.05 "Playfair Display",serif;margin:0}
+.tiles{display:flex;align-items:center;gap:.8rem;margin-bottom:1.2rem}
+.tile{width:clamp(104px,27vw,150px);padding:.5rem .8rem .7rem;border-radius:10px;border-color:var(--gold);text-align:center;position:relative}
+.tile small{position:absolute;left:.6rem;top:.3rem;color:var(--gold);font-size:.8rem}
+.tile b{display:block;font:700 3.2rem/1.1 "Bodoni Moda",serif;color:var(--gold)}
+.tile span{font-size:.78rem;color:var(--muted)}
+.plus{font:500 2rem "Bodoni Moda",serif;color:var(--aqua)}
+.quote{font:italic 500 clamp(2.2rem,6.8vw,4.6rem)/1.05 "Bodoni Moda",serif;margin:0}
 .quote em{color:var(--gold)}
-.bond{display:flex;gap:.8rem;align-items:center;margin-top:1.2rem;color:var(--gold)}
+.bond{display:flex;gap:.8rem;align-items:center;margin-top:1.1rem;color:var(--aqua)}
 .bond svg{width:64px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
-.towns{margin-top:1.6rem;display:grid;gap:.9rem}
-.town{padding:1rem 1.3rem;border-radius:14px}
-.town b{display:block;font:500 1.5rem "Playfair Display",serif}
-.town small{color:var(--muted)}
-.l.big{font-size:1.3rem;max-width:34ch;color:var(--ink)}
-.town p.d{margin:.4rem 0 0;color:var(--muted);font-size:.95rem;line-height:1.5}
-.dist{color:var(--gold);padding-left:1.3rem;border-left:2px dashed var(--gold);margin-left:1rem}
+.towns{margin-top:1.5rem;display:grid;gap:.8rem}
+.town{padding:.9rem 1.2rem;border-radius:14px}
+.town b{display:block;font:500 1.4rem "Bodoni Moda",serif}
+.town small{color:var(--aqua)}
+.town p.d{margin:.4rem 0 0;color:var(--muted);font-size:.93rem;line-height:1.5}
+.dist{color:var(--gold);padding-left:1.2rem;border-left:2px dashed var(--gold);margin-left:1rem}
 .count{display:flex;gap:clamp(.8rem,4vw,2.4rem);margin-top:1.4rem;flex-wrap:wrap}
-.count b{display:block;font:500 clamp(2.8rem,9vw,5.2rem)/1 "Playfair Display",serif;color:var(--gold)}
+.count b{display:block;font:500 clamp(2.8rem,9vw,5.2rem)/1 "Bodoni Moda",serif;color:var(--gold)}
 .count small{color:var(--muted)}
 .cards{display:grid;gap:1rem;margin-top:1.4rem}
 .card{padding:1.1rem 1.4rem;border-radius:16px;display:flex;gap:1.2rem;align-items:center}
@@ -67,7 +85,7 @@ p.l{color:var(--muted);margin:1rem 0 0;max-width:44ch}
 .card h3{font-size:1.7rem}
 .card b{display:block;color:var(--gold);font-weight:600}
 .card span{color:var(--muted)}
-.btn{display:inline-block;margin-top:1.4rem;background:var(--gold);color:#241636;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;text-shadow:none}
+.btn{display:inline-block;margin-top:1.3rem;background:var(--gold);color:#17301f;padding:.8rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;text-shadow:none}
 .nav{position:fixed;left:0;right:0;bottom:calc(1rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;align-items:center;gap:1rem;z-index:5}
 .nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);color:var(--ink);font-size:1.2rem;cursor:pointer}
 .dots{display:flex;gap:.5rem}
@@ -75,26 +93,25 @@ p.l{color:var(--muted);margin:1rem 0 0;max-width:44ch}
 .dots button[aria-current="true"]{background:var(--gold);width:26px;border-radius:6px}
 .portrait{margin:1.2rem 0 0;width:max-content;max-width:100%}
 .portrait img{display:block;height:clamp(240px,46vh,430px);width:auto;max-width:100%;border-radius:18px;border:2px solid var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.4)}
-.portrait figcaption{margin-top:.6rem;font:italic 500 1.2rem "Playfair Display",serif;color:var(--gold);text-align:center}
+.portrait figcaption{margin-top:.6rem;font:italic 500 1.2rem "Bodoni Moda",serif;color:var(--gold);text-align:center}
 .routes{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
 .routes .btn{margin:0;padding:.65rem 1.1rem;font-size:.92rem}
 .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--gold)}
-@media (max-width:700px){svg.scene{height:44vh}#sun{left:55%}.slide{padding-top:4.2rem}.card{padding:.8rem 1rem}}
-@media (prefers-reduced-motion:reduce){#stars i,#bokeh i,.heart{animation:none}body,#sun,.slide{transition:none}}
+@media (max-width:700px){svg.scene{height:46vh}#sun{left:58%}.slide{padding-top:4.4rem}.card{padding:.8rem 1rem}}
+@media (prefers-reduced-motion:reduce){#sat,#sat .p,.bird,#mol svg,.sh,#stars i,.heart{animation:none}body,#sun,.slide{transition:none}}
 </style>
 </head>
-<body data-s="0">
+<body>
 
 <div id="stars" aria-hidden="true"></div>
 <div id="sun" aria-hidden="true"></div>
-<svg class="scene" viewBox="0 0 1000 500" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
-  <path class="sil" d="M0 380C150 330 260 360 380 350S600 320 720 350 900 340 1000 330V500H0z" opacity=".55"/>
-  <g id="gop"></g>
-  <g id="palms"></g>
-  <path class="sil" d="M0 455C200 440 400 462 600 450S850 440 1000 452V500H0z"/>
-</svg>
-<div id="bokeh" aria-hidden="true"></div>
-<div class="garland" aria-hidden="true"></div>
+<svg id="sat" viewBox="0 0 42 48" aria-hidden="true"><g fill="#CFD8E8" stroke="#6C7A99" stroke-width="1"><rect x="16" y="14" width="10" height="14" rx="2"/><rect x="1" y="17" width="12" height="8"/><rect x="29" y="17" width="12" height="8"/></g><path d="M21 28v6" stroke="#CFD8E8" stroke-width="1.5"/><circle class="p" cx="21" cy="36" r="10" fill="none" stroke="#86E6D4" stroke-width="1.5"/></svg>
+<svg class="bird" style="top:24%;animation-duration:30s" viewBox="0 0 26 12"><path d="M1 10Q7 0 13 8Q19 0 25 10"/></svg>
+<svg class="bird" style="top:30%;animation-duration:38s;animation-delay:-12s" viewBox="0 0 26 12"><path d="M1 10Q7 0 13 8Q19 0 25 10"/></svg>
+<svg class="bird" style="top:21%;animation-duration:34s;animation-delay:-22s;width:20px" viewBox="0 0 26 12"><path d="M1 10Q7 0 13 8Q19 0 25 10"/></svg>
+<svg class="scene" id="scene" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<div id="mol" aria-hidden="true"></div>
+<div class="thor" aria-hidden="true"></div>
 
 <main class="deck">
   <section class="slide on" data-n="hello" aria-label="Welcome">
@@ -111,6 +128,10 @@ p.l{color:var(--muted);margin:1rem 0 0;max-width:44ch}
     <p class="l big">He maps the earth. She studies what it is made of. Between Thiruthuraipoondi and Sirkali lies about 80 km of Cauvery delta, and from here on, one shared address.</p>
   </section>
   <section class="slide" data-n="bond" aria-label="Our bond">
+    <div class="tiles">
+      <div class="tile glass"><small>16</small><b>S</b><span>Suryaprakash</span></div><span class="plus">+</span>
+      <div class="tile glass"><small>19</small><b>K</b><span>Roshini</span></div>
+    </div>
     <p class="quote">Latitude and longitude, meet <em>covalent bond.</em></p>
     <div class="bond"><svg viewBox="0 0 64 24"><circle cx="10" cy="12" r="8"/><circle cx="54" cy="12" r="8"/><path d="M18 9h28M18 15h28"/></svg><span class="ta">இரு உள்ளங்கள், ஒரு பந்தம்</span></div>
   </section>
@@ -149,35 +170,42 @@ p.l{color:var(--muted);margin:1rem 0 0;max-width:44ch}
 
 <script>
 var WEDDING=new Date("2027-02-26T07:30:00+05:30");
-// sky per slide: top, bottom, sun y, sun colour, sun glow, stars, silhouette, window glow
-var sky=[["#2b2150","#f2a65a","68%","#FFD27A","rgba(255,190,100,.55)",0,"#150e2a",.15],
- ["#3a67a8","#f4c982","42%","#FFE9A8","rgba(255,230,150,.5)",0,"#1c1a3a",.1],
- ["#3a2a6b","#f08a5d","60%","#FFB070","rgba(255,160,90,.5)",.05,"#150e2a",.3],
- ["#3b1f5e","#e8795a","74%","#FF8B5E","rgba(255,120,80,.5)",.1,"#150e2a",.4],
- ["#14264f","#c4566b","86%","#FF7A6B","rgba(255,100,90,.45)",.5,"#0e0a22",.7],
- ["#060b22","#1b2a5a","22%","#EDEBFF","rgba(200,200,255,.35)",1,"#05061a",1],
- ["#070d27","#25306a","18%","#EDEBFF","rgba(200,200,255,.35)",1,"#05061a",1],
- ["#1b2a55","#f6b552","72%","#FFE08A","rgba(255,210,110,.6)",.05,"#150e2a",.2]];
-var slides=[].slice.call(document.querySelectorAll(".slide")),dots=document.getElementById("dots"),cur=0,S=document.body.style,R=document.documentElement.style;
+// a, b, sunY, sun, glow, stars, hill, l1, l2, l3, water, molecule glow, birds
+var sky=[
+["#2f2a5e","#f4a860","66%","#FFD27A","rgba(255,190,100,.55)",0,"#6b5a86","#3b6b3f","#5a8a46","#7fa653","#e9a27a",.35,.3],
+["#3a72b5","#bfe0f0","40%","#FFF1B8","rgba(255,240,170,.5)",0,"#6f8fb5","#3f8a3f","#62a84a","#8fc25a","#8ed0e6",.25,1],
+["#3c7bbf","#f6d58a","28%","#FFF3C0","rgba(255,240,180,.5)",0,"#7a92b0","#3f8a3f","#68ad4c","#9bc95f","#7fcbe0",.2,1],
+["#3b1f5e","#e8795a","76%","#FF8B5E","rgba(255,120,80,.5)",.1,"#5a3a6e","#34503a","#4a6a3a","#6a7a3c","#e48a74",.5,.2],
+["#14264f","#c4566b","88%","#FF7A6B","rgba(255,100,90,.45)",.5,"#2a2a5a","#20382f","#2c4a35","#3c5a3a","#a05a7a",.8,0],
+["#060b22","#1b2a5a","22%","#EDEBFF","rgba(200,200,255,.35)",1,"#0f1a3e","#0c2420","#103226","#17432e","#1f3a6a",1,0],
+["#04081a","#151f4a","16%","#EDEBFF","rgba(200,200,255,.3)",1,"#0b1334","#0a1e1c","#0e2b22","#143a28","#1a3160",1,0],
+["#1b2a55","#f6b552","72%","#FFE08A","rgba(255,210,110,.6)",.05,"#5a5080","#3b6b3f","#5a8a46","#7fa653","#f0b070",.4,.4]];
+var slides=[].slice.call(document.querySelectorAll(".slide")),dots=document.getElementById("dots"),cur=0,R=document.documentElement.style;
 
-// gopuram + palms + stars + bokeh
-(function(){var g="",y=420,n;for(n=0;n<8;n++){var w=300-n*34,h=38;y-=h;g+='<rect class="sil" x="'+(780-w/2)+'" y="'+y+'" width="'+w+'" height="'+h+'"/><polygon class="sil" points="'+(780-w/2-8)+','+y+' '+(780+w/2+8)+','+y+' '+(780+w/2-14)+','+(y-8)+' '+(780-w/2+14)+','+(y-8)+'"/>';
-  for(var k=0;k<5-Math.floor(n/2);k++)g+='<rect class="win" x="'+(780-w/2+14+k*((w-40)/Math.max(1,4-Math.floor(n/2)))-3)+'" y="'+(y+12)+'" width="7" height="14" rx="3"/>'}
- g+='<rect class="sil" x="'+(780-80)+'" y="420" width="160" height="40"/><rect class="sil" x="772" y="'+(y-26)+'" width="16" height="22"/><ellipse class="sil" cx="780" cy="'+(y-34)+'" rx="9" ry="12"/><rect class="sil" x="779" y="'+(y-52)+'" width="2" height="14"/>';
- document.getElementById("gop").innerHTML=g;
- var p="",t=[[60,440,150],[130,450,110],[930,445,120]];t.forEach(function(q){var x=q[0],b=q[1],h=q[2];p+='<path d="M'+x+' '+b+'Q'+(x+14)+' '+(b-h/2)+' '+(x+6)+' '+(b-h)+'" style="stroke:var(--sil)" stroke-width="5" fill="none"/>';for(var i=0;i<7;i++){var a=-170+i*30,r=a*Math.PI/180,ex=x+6+Math.cos(r)*46,ey=b-h+Math.sin(r)*22+10;p+='<path d="M'+(x+6)+' '+(b-h)+'Q'+((x+6+ex)/2)+' '+(b-h-26)+' '+ex+' '+ey+'" style="stroke:var(--sil)" stroke-width="3" fill="none" stroke-linecap="round"/>'}});
- document.getElementById("palms").innerHTML=p;
- var s="";for(n=0;n<70;n++)s+='<i style="left:'+(Math.random()*100).toFixed(1)+'%;top:'+(Math.random()*55).toFixed(1)+'%;animation-delay:-'+(Math.random()*3).toFixed(1)+'s;animation-duration:'+(2+Math.random()*3).toFixed(1)+'s"></i>';
- document.getElementById("stars").innerHTML=s;
- var b="";for(n=0;n<14;n++){var z=14+Math.random()*34;b+='<i style="left:'+(Math.random()*100).toFixed(0)+'%;width:'+z+'px;height:'+z+'px;animation-duration:'+(10+Math.random()*10).toFixed(1)+'s;animation-delay:-'+(Math.random()*12).toFixed(1)+'s"></i>'}
- document.getElementById("bokeh").innerHTML=b})();
+// landscape: contour hills, paddy terraces, Cauvery river, trees
+(function(){var s='<path d="M0 330C100 280 200 300 300 270S480 225 580 268 760 300 860 248 960 258 1000 280V500H0z" style="fill:var(--hill)"/>',i,x,d;
+ for(i=0;i<6;i++){d="";for(x=0;x<=1000;x+=20)d+=(x?"L":"M")+x+" "+(300+i*15+Math.sin(x/70+i)*13).toFixed(1);s+='<path d="'+d+'" fill="none" stroke="#fff" stroke-opacity=".17"/>'}
+ s+='<path d="M0 385C120 345 240 365 360 348S600 332 720 352 900 342 1000 358V500H0z" style="fill:var(--l1)"/>';
+ for(i=0;i<5;i++){var y=392+i*24;s+='<path d="M0 '+y+'C250 '+(y-12)+' 500 '+(y+10)+' 1000 '+(y-6)+'V500H0z" style="fill:var(--l'+(i%2?3:2)+')"/>'}
+ s+='<path d="M545 338C575 362 470 384 505 412C540 440 400 452 372 500H480C492 462 600 442 566 406C540 380 612 362 575 338z" style="fill:var(--wr)"/><ellipse class="sh" cx="520" cy="400" rx="22" ry="3"/><ellipse class="sh" style="animation-delay:-2s" cx="470" cy="455" rx="30" ry="3"/>';
+ for(i=0;i<16;i++){var tx=20+Math.random()*960;if(tx>440&&tx<620)continue;var ty=372+Math.random()*50;s+='<rect class="tr" x="'+(tx-1.5)+'" y="'+ty+'" width="3" height="10"/><ellipse class="tr" cx="'+tx+'" cy="'+(ty-2)+'" rx="'+(7+Math.random()*5).toFixed(1)+'" ry="'+(8+Math.random()*4).toFixed(1)+'"/>'}
+ document.getElementById("scene").innerHTML=s;
+ var st="";for(i=0;i<70;i++)st+='<i style="left:'+(Math.random()*100).toFixed(1)+'%;top:'+(Math.random()*100).toFixed(1)+'%;animation-delay:-'+(Math.random()*3).toFixed(1)+'s;animation-duration:'+(2+Math.random()*3).toFixed(1)+'s"></i>';
+ document.getElementById("stars").innerHTML=st;
+ // molecules drifting up like fireflies
+ var m="";for(i=0;i<14;i++){var z=34+Math.random()*34,n=3+Math.floor(Math.random()*3),p=[],a,b="",c="";
+  if(i%3===0){for(a=0;a<6;a++){var r=a*Math.PI/3;p.push([30+Math.cos(r)*17,30+Math.sin(r)*17])}}
+  else for(a=0;a<n;a++){p.push([12+Math.random()*36,12+Math.random()*36])}
+  p.forEach(function(q,j){var w=p[(j+1)%p.length];b+='<line x1="'+q[0]+'" y1="'+q[1]+'" x2="'+w[0]+'" y2="'+w[1]+'"/>';c+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="'+(3+Math.random()*2.5).toFixed(1)+'"/>'});
+  m+='<svg viewBox="0 0 60 60" style="left:'+(Math.random()*95).toFixed(0)+'%;width:'+z.toFixed(0)+'px;animation-duration:'+(14+Math.random()*14).toFixed(1)+'s;animation-delay:-'+(Math.random()*20).toFixed(1)+'s">'+b+c+'</svg>'}
+ document.getElementById("mol").innerHTML=m})();
 
 slides.forEach(function(s,i){var b=document.createElement("button");b.setAttribute("aria-label","Go to "+s.getAttribute("aria-label"));b.onclick=function(){go(i)};dots.appendChild(b)});
 function go(i){
-  cur=Math.max(0,Math.min(slides.length-1,i));var c=sky[cur];
+  cur=Math.max(0,Math.min(slides.length-1,i));var c=sky[cur],k=["--a","--b","--sy","--sc","--sg","--st","--hill","--l1","--l2","--l3","--wr","--fi","--bd"];
   slides.forEach(function(s,j){s.classList.toggle("on",j===cur)});
   [].forEach.call(dots.children,function(b,j){b.setAttribute("aria-current",j===cur)});
-  R.setProperty("--a",c[0]);R.setProperty("--b",c[1]);R.setProperty("--sy",c[2]);R.setProperty("--sc",c[3]);R.setProperty("--sg",c[4]);R.setProperty("--st",c[5]);R.setProperty("--sil",c[6]);R.setProperty("--gl",c[7]);
+  k.forEach(function(n,j){R.setProperty(n,c[j])});
   document.getElementById("prev").style.visibility=cur?"visible":"hidden";
   document.getElementById("next").style.visibility=cur<slides.length-1?"visible":"hidden";
   try{history.replaceState(null,"","#"+slides[cur].getAttribute("data-n"))}catch(e){}
